@@ -2,6 +2,8 @@
 
 Aplikasi kasir Android untuk UMKM. Datanya tersimpan di Google Spreadsheet milik Anda, lewat Google Apps Script.
 
+**[Unduh APK versi terbaru](https://github.com/erikokaruniawan/posheet/releases/latest)** (Android 8.0 ke atas)
+
 <p align="center">
   <img src="docs/promosi/01-kasir.png" width="32%" alt="Layar Kasir dengan foto produk, harga, dan stok">
   <img src="docs/promosi/02-pembayaran.png" width="32%" alt="Pembayaran tunai, QRIS, atau transfer dengan kembalian otomatis">
@@ -192,7 +194,7 @@ Contoh tampilan URL yang sudah aktif:
 
 ## 2. Pasang aplikasi
 
-Salin `android/app/build/outputs/apk/debug/app-debug.apk` ke HP lalu buka (Android 8.0 ke atas).
+Unduh APK dari [halaman rilis](https://github.com/erikokaruniawan/posheet/releases/latest) di HP, lalu buka filenya (Android 8.0 ke atas). Bila Android meminta, izinkan pemasangan dari sumber ini.
 Di aplikasi buka **Atur**, isi URL dan token, lalu ketuk **Simpan & hubungkan**.
 
 ## Mengedit langsung di spreadsheet
