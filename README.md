@@ -2,6 +2,15 @@
 
 Aplikasi kasir Android untuk UMKM. Datanya tersimpan di Google Spreadsheet milik Anda, lewat Google Apps Script.
 
+## Kelebihan
+
+- **Gratis, tanpa langganan.** Data tersimpan di Google Spreadsheet milik Anda sendiri.
+- **Mendukung foto produk.** Ambil dari kamera atau galeri HP, atau sisipkan langsung di spreadsheet.
+- **Mode Admin.** Akses ke semua menu, termasuk produk, laporan, dan pengaturan toko, dilindungi PIN.
+- **Mode Kasir.** Hanya menampilkan menu Kasir, Riwayat, dan Atur yang terbatas, tanpa URL dan token.
+- **Multi-perangkat.** Beberapa HP memakai satu spreadsheet, dan stoknya tidak saling menimpa.
+- **Tetap jalan tanpa internet.** Transaksi terkirim otomatis saat HP kembali online.
+
 ## Fitur
 
 | Bagian | Yang bisa dilakukan |
@@ -18,6 +27,10 @@ Aplikasi kasir Android untuk UMKM. Datanya tersimpan di Google Spreadsheet milik
 | **Warna tampilan** | Memilih satu dari enam warna di menu Atur, berlaku per HP |
 
 Panduan ini juga ada di aplikasi: **Atur > Panduan penggunaan**. Di sana `Code.gs` bisa langsung dikirim atau disalin.
+
+## Butuh bantuan?
+
+Bila mengalami kesulitan, hubungi saya lewat email: [eriko@polines.ac.id](mailto:eriko@polines.ac.id). Jangan kirim token, Web app URL, atau PIN di dalam email.
 
 ## 1. Siapkan spreadsheet
 
