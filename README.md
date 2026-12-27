@@ -2,6 +2,12 @@
 
 Aplikasi kasir Android untuk UMKM. Datanya tersimpan di Google Spreadsheet milik Anda, lewat Google Apps Script.
 
+<p align="center">
+  <img src="docs/promosi/01-kasir.png" width="32%" alt="Layar Kasir dengan foto produk, harga, dan stok">
+  <img src="docs/promosi/02-pembayaran.png" width="32%" alt="Pembayaran tunai, QRIS, atau transfer dengan kembalian otomatis">
+  <img src="docs/promosi/06-laporan.png" width="32%" alt="Laporan omzet, laba kotor, dan produk terlaris">
+</p>
+
 ## Kelebihan
 
 - **Gratis, tanpa langganan.** Data tersimpan di Google Spreadsheet milik Anda sendiri.
@@ -25,6 +31,15 @@ Aplikasi kasir Android untuk UMKM. Datanya tersimpan di Google Spreadsheet milik
 | **Tanpa internet** | Tetap bertransaksi; data disimpan di HP lalu dikirim otomatis saat online |
 | **Beberapa HP** | Memakai satu spreadsheet bersama; HP lain disambungkan lewat file `.psht` |
 | **Warna tampilan** | Memilih satu dari enam warna di menu Atur, berlaku per HP |
+
+## Tampilan lainnya
+
+<p align="center">
+  <img src="docs/promosi/03-struk.png" width="24%" alt="Struk dengan logo toko yang siap dibagikan">
+  <img src="docs/promosi/04-produk.png" width="24%" alt="Daftar produk dengan foto, harga, dan stok">
+  <img src="docs/promosi/05-riwayat.png" width="24%" alt="Riwayat transaksi per hari">
+  <img src="docs/promosi/07-warna.png" width="24%" alt="Pilihan warna tampilan aplikasi">
+</p>
 
 Panduan ini juga ada di aplikasi: **Atur > Panduan penggunaan**. Di sana `Code.gs` bisa langsung dikirim atau disalin.
 
