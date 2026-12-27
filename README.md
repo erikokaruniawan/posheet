@@ -13,6 +13,8 @@ Panduan ini juga ada di aplikasi: **Atur > Panduan penggunaan**. Di sana `Code.g
 
 ## 1. Siapkan spreadsheet
 
+Versi bergambar langkah demi langkah: [Tutorial setup Google Sheets](docs/setup-google-sheets.md).
+
 1. Buat spreadsheet baru dengan akun Gmail biasa: buka [drive.google.com](https://drive.google.com), lalu klik **Baru > Google Spreadsheet**.
 2. Buka **Extensions > Apps Script**, hapus isinya, tempel seluruh isi `apps-script/Code.gs`, lalu simpan. Tombol **Run** tidak perlu ditekan.
 3. Muat ulang halaman spreadsheet. Setelah menu **POSHEET** muncul, pilih **1. Siapkan spreadsheet**.
