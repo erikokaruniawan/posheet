@@ -2,12 +2,20 @@
 
 Aplikasi kasir Android untuk UMKM. Datanya tersimpan di Google Spreadsheet milik Anda, lewat Google Apps Script.
 
-- **Kasir**: cari produk, kategori, diskon Rp/%, pajak, tunai/QRIS/transfer, kembalian, bagikan struk
-- **Warna tampilan**: enam pilihan di menu Atur, berlaku per HP
-- **Produk**: harga jual, harga modal, stok, SKU; bisa diedit di HP maupun langsung di spreadsheet
-- **Riwayat & laporan**: pembatalan transaksi, omzet, laba kotor, produk terlaris (60 hari terakhir di HP)
-- **Tetap jalan tanpa internet**: transaksi disimpan di HP lalu dikirim otomatis saat online
-- **Beberapa HP** dapat memakai satu spreadsheet
+## Fitur
+
+| Bagian | Yang bisa dilakukan |
+|---|---|
+| **Kasir** | Mencari produk, memilih kategori, memberi diskon Rp atau %, menghitung pajak dan kembalian, serta menerima tunai, QRIS, atau transfer |
+| **Produk** | Mengatur harga jual, harga modal, stok, SKU, dan foto, di HP maupun langsung di spreadsheet |
+| **Riwayat** | Melihat dan membatalkan transaksi; stok ikut kembali |
+| **Laporan** | Melihat omzet, laba kotor, dan produk terlaris (60 hari terakhir di HP) |
+| **Struk** | Membagikan struk sebagai teks, atau mencetaknya ke printer Bluetooth 58 mm dan 80 mm lengkap dengan logo toko |
+| **Mode Admin dan Kasir** | Membatasi menu yang terlihat oleh kasir, dengan PIN |
+| **Mode kiosk** | Menyematkan aplikasi di layar Kasir, dengan layar tetap menyala |
+| **Tanpa internet** | Tetap bertransaksi; data disimpan di HP lalu dikirim otomatis saat online |
+| **Beberapa HP** | Memakai satu spreadsheet bersama; HP lain disambungkan lewat file `.psht` |
+| **Warna tampilan** | Memilih satu dari enam warna di menu Atur, berlaku per HP |
 
 Panduan ini juga ada di aplikasi: **Atur > Panduan penggunaan**. Di sana `Code.gs` bisa langsung dikirim atau disalin.
 
