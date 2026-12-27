@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Posheet" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F6F8F5</item>
+    </style>
+    <color name="ic_bg">#0B6B4F</color>
+</resources>
